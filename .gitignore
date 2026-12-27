@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env
+.env*.local
+!.env.example
+*.log
+.DS_Store
+/prisma/dev.db
+coverage/
+
+.vercel
+.env*
